@@ -50,8 +50,6 @@ Currently building the ML research pipeline at [RadNomics](https://radnomics.co.
       <td width="50%" valign="top">
         Zenodo DOI: <a href="https://doi.org/10.5281/zenodo.20018309">10.5281/zenodo.20018309</a>
         <br>
-        Hugging Face DOI: <a href="https://doi.org/10.57967/hf/11258">10.57967/hf/11258</a>
-        <br>
         Hugging Face model card: <a href="https://huggingface.co/SimonYip22/bioclinicalbert-icu-entity-validator">SimonYip22/bioclinicalbert-icu-entity-validator</a>
       </td>
       <td width="50%" valign="top">
