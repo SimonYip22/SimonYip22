@@ -66,12 +66,12 @@ Currently building the ML research pipeline at [RadNomics](https://radnomics.co.
 
 - Built core radiology report data pipeline from **2.3M MIMIC-IV reports**, producing **15.6M augmented reconstruction pairs** and a **7,000-task evaluation benchmark** across **7 controlled transformations**
 - Created scalable LLM evaluation framework across **9 proprietary and open models**, analysing **63,000 validated generations** using textual, semantic, radiology-aware, and operational metrics
-- Implementing MedGemma 4B/27B LoRA fine-tuning pipeline for production-system radiology report generation task
+- Currently implementing LoRA fine-tuning pipeline for product-specific report generation task
 - Ran core ML experimentation within **private GCP/GKE infrastructure**, presenting research findings to founding team, to directly inform model-selection and product-implementation decisions
 
 ## Education
 
-- ***Master of Science (MSc), Computer Science with Artificial Intelligence (Predicted Distinction)*** @ City St George’s, University of London
+- ***Master of Science (MSc), Computer Science with Artificial Intelligence*** @ City St George’s, University of London
 - ***Bachelor of Medicine, Bachelor of Surgery (MBBS), Medicine*** @ Norwich Medical School, University of East Anglia
 
 ## Technical Skills
