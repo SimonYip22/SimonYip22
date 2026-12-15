@@ -1,6 +1,6 @@
 # Simon Yip
 
-Machine learning engineer within healthcare, focusing on clinical NLP, time-series modelling, and radiology-applied LLMs
+Machine learning engineer applied in healthcare, focusing on clinical NLP, time-series modelling, and radiology-applied LLMs
 
 Currently building the ML research pipeline at [RadNomics](https://radnomics.co.uk), involving large-scale clinical dataset augmentation, radiology report generation, LLM benchmarking, and LoRA fine-tuning
 
